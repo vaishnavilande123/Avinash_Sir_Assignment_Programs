@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "task": "Complete Assignment",
+        "isCompleted": true
+    },
+    {
+        "id": 2,
+        "task": "Buy Grocery",
+        "isCompleted": true
+    },
+    {
+        "id": 5,
+        "task": "Go to college",
+        "isCompleted": true
+    }
+]
