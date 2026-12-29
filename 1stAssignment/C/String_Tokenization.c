@@ -21,6 +21,7 @@ int main()
     int l=0;  //for columns
     
     while(i < strlen(text)){
+
         if(text[i] != delimeter){
             stringTokens[k][l] = text[i];
             l++;
@@ -32,6 +33,7 @@ int main()
         i++;
     }
     
+    printf("String Tokens: \n");
     for(int i=0; i <= k; i++){
         printf("%s \n", stringTokens[i]);
     }

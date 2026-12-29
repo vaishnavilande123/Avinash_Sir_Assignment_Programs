@@ -1,4 +1,3 @@
-
 function splitString(text, delimiter) {
 
     let stringTokens = [];

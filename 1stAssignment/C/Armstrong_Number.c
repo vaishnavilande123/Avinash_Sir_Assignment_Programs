@@ -5,10 +5,13 @@
 int main()
 {
     int number;
+
     printf("Enter a number: ");
     scanf("%d", &number);
+
     int tempNumber = number;
     
+    //count digits
     int count = 0;
     while(tempNumber!=0){
         tempNumber = tempNumber / 10;

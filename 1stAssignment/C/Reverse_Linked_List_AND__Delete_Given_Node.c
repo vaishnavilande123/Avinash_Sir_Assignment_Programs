@@ -105,11 +105,14 @@ int main()
     insertAtEnd(&head, 15);
     insertAtEnd(&head, 20);
     
+    printf("Original Linked List: ");
     printList(&head);
     
+    printf("Reversed Linked List: ");
     reverseList(&head);
     printList(&head);
     
+    printf("After Deleting a Node: ");
     deleteNode(&head, 3);
     printList(&head);
 

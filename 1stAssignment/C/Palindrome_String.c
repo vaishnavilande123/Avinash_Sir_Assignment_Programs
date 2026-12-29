@@ -6,6 +6,7 @@
 int main()
 {
     char text[50];
+
     printf("Enter a string: ");
     fgets(text, sizeof(text), stdin);
     
@@ -18,10 +19,12 @@ int main()
     bool isPalindrome = true;
     
     while(start<end){
+
         if(text[start] != text[end]){
             isPalindrome = false;
             break;
         }
+        
         start++;
         end--;
     }

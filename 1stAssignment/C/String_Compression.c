@@ -13,6 +13,7 @@ int main()
        while(text[++i] == ch){
            count++;
       }
+      
       printf("%c%d", ch, count);
     }
    

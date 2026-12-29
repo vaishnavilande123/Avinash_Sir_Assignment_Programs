@@ -6,6 +6,7 @@
 int main()
 {
     int n;
+    
     printf("Enter a nth term: ");
     scanf("%d", &n);
     
